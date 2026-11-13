@@ -239,7 +239,7 @@ com.example.projectandroid
 └── MainActivity.kt
 ```
 
-*Remarque : cette arborescence représente l'organisation logique du projet. Les noms peuvent être adaptés à l'arborescence réelle du dépôt.*
+
 
 ---
 
