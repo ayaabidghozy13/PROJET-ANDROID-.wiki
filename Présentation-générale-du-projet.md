@@ -46,7 +46,7 @@
 
 # 1. Présentation du projet
 
-**Rick and Morty Explorer** est une application mobile Android développée en Kotlin dans le cadre d'un projet universitaire.
+**Rick and Morty Explorer** est une application mobile Android développée en Kotlin : 
 
 Elle permet aux utilisateurs de découvrir l'univers de la série *Rick and Morty* à travers une interface interactive et moderne.
 
@@ -484,10 +484,10 @@ Pour exécuter le projet, il faut disposer de :
 Ouvrir un terminal et exécuter :
 
 ```bash
-git clone [URL_DU_DEPOT_GITHUB]
+git clone [[URL_DU_DEPOT_GITHUB](https://github.com/ayaabidghozy13/PROJET-ANDROID-.git)]
 ```
 
-Remplacer `[URL_DU_DEPOT_GITHUB]` par l'adresse réelle du dépôt.
+
 
 ## 10.3. Ouvrir le projet
 
