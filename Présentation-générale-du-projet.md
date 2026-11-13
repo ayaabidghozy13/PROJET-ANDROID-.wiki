@@ -19,7 +19,6 @@
 | API | Rick and Morty API |
 | Stockage local | Preferences DataStore |
 
-| Année universitaire | 2026-2027|
 
 
 ---
