@@ -484,7 +484,7 @@ Pour exécuter le projet, il faut disposer de :
 Ouvrir un terminal et exécuter :
 
 ```bash
-git clone [[URL_DU_DEPOT_GITHUB](https://github.com/ayaabidghozy13/PROJET-ANDROID-.git)]
+git clone [https://github.com/ayaabidghozy13/PROJET-ANDROID-.git]
 ```
 
 
