@@ -18,9 +18,9 @@
 | Architecture | MVVM |
 | API | Rick and Morty API |
 | Stockage local | Preferences DataStore |
-| Auteur | [Nom et prénom] |
-| Année universitaire | [Année] |
-| Dépôt GitHub | [Lien du dépôt] |
+
+| Année universitaire | 2026-2027|
+
 
 ---
 
